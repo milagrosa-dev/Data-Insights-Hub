@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz - Data Insights Hub</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="./learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="./learn/python.html">Python</a></li>
+        <li><a href="./learn/powerbi.html">Power BI</a></li>
+        <li><a href="./learn/sql.html">SQL</a></li>
+        <li><a href="./learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="./learn/tableau.html">Tableau</a></li>
+        <li><a href="./learn/excel.html">Excel</a></li>
+        <li><a href="./learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="./blog.html">Blog</a></li>
+    <li><a href="./quiz.html">Quiz</a></li>
+    <li><a href="./contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<div class="page-header">
+  <h1>🎯 Data Analysis Quiz</h1>
+  <p>Test your knowledge and learn new things about data analysis!</p>
+</div>
+
+<main>
+  <section class="quiz-section">
+    <h2>Quick Quiz: How much do you know about Data Analysis?</h2>
+
+    <form id="quizForm">
+
+      <div class="question">
+        <p>1. What is the primary goal of data analysis?</p>
+        <label><input type="radio" name="q1" value="a"> To collect data only</label><br>
+        <label><input type="radio" name="q1" value="b"> To extract meaningful insights from data</label><br>
+        <label><input type="radio" name="q1" value="c"> To delete unnecessary files</label>
+      </div>
+
+      <div class="question">
+        <p>2. Which of the following is a popular data visualization tool?</p>
+        <label><input type="radio" name="q2" value="a"> Power BI</label><br>
+        <label><input type="radio" name="q2" value="b"> SQL Server</label><br>
+        <label><input type="radio" name="q2" value="c"> Python IDE</label>
+      </div>
+
+      <div class="question">
+        <p>3. Which Python library is commonly used for data analysis?</p>
+        <label><input type="radio" name="q3" value="a"> Pandas</label><br>
+        <label><input type="radio" name="q3" value="b"> Flask</label><br>
+        <label><input type="radio" name="q3" value="c"> Bootstrap</label>
+      </div>
+
+      <div class="question">
+        <p>4. Machine Learning is used to:</p>
+        <label><input type="radio" name="q4" value="a"> Predict outcomes from data patterns</label><br>
+        <label><input type="radio" name="q4" value="b"> Paint charts manually</label><br>
+        <label><input type="radio" name="q4" value="c"> Clean office desks</label>
+      </div>
+
+      <button type="button" onclick="checkQuiz()" class="learn-btn">Submit Quiz</button>
+    </form>
+
+    <div id="quizResult" style="margin-top:20px; font-size:18px; color:#5a4bff;"></div>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

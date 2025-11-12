@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SQL Tricks Every Data Analyst Should Know | Data Insights Hub</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="../learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="../learn/python.html">Python</a></li>
+        <li><a href="../learn/powerbi.html">Power BI</a></li>
+        <li><a href="../learn/sql.html">SQL</a></li>
+        <li><a href="../learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="../learn/tableau.html">Tableau</a></li>
+        <li><a href="../learn/excel.html">Excel</a></li>
+        <li><a href="../learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="../blog.html">Blog</a></li>
+    <li><a href="../quiz.html">Quiz</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+  <div class="page-header">
+    <h1>💾 SQL Tricks Every Data Analyst Should Know</h1>
+    <p>Advanced tips, query patterns, and optimizations that make your SQL powerful and fast.</p>
+  </div>
+
+  <main style="max-width:1000px;margin:30px auto;padding:20px;">
+    <section>
+      <h2>Intro</h2>
+      <p>This article focuses on thought-through SQL patterns, the sort of tricks that save time — window functions, common table expressions (CTEs), efficient joins, and ways to approach slightly tricky analytics problems with elegant SQL solutions.</p>
+      <img src="../images/1b1f49b3-0b4f-4c72-a0bc-5f79b5b620a3.jfif" alt="SQL tricks" style="width:500px;border-radius:8px;margin:15px 0;">
+    </section>
+
+    <section>
+      <h2>1 — Window Functions</h2>
+      <p>Window functions let you compute aggregates but keep row-level detail — very powerful for ranking, running totals, or lag/lead comparisons.</p>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+SELECT user_id, order_date, total,
+       SUM(total) OVER (PARTITION BY user_id ORDER BY order_date) AS running_total
+FROM orders;
+      </pre>
+    </section>
+
+    <section>
+      <h2>2 — Common Table Expressions (CTEs)</h2>
+      <p>CTEs (<code>WITH</code>) improve readability by breaking complex queries into named steps.</p>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+WITH monthly AS (
+  SELECT date_trunc('month', order_date) AS month, SUM(total) AS revenue
+  FROM orders
+  GROUP BY 1
+)
+SELECT month, revenue, LAG(revenue) OVER (ORDER BY month) AS prev_month
+FROM monthly;
+      </pre>
+    </section>
+
+    <section>
+      <h2>3 — Efficient Joins</h2>
+      <p>Use the correct join type. Ensure join columns are indexed and filter early in the query to reduce rows before expensive joins.</p>
+    </section>
+
+    <section>
+      <h2>4 — Use EXISTS Instead of IN for Subqueries (Sometimes)</h2>
+      <p>When checking for existence, <code>EXISTS</code> can be faster than <code>IN</code> on large sets.</p>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+-- prefer this
+SELECT c.*
+FROM customers c
+WHERE EXISTS (
+  SELECT 1 FROM orders o WHERE o.customer_id = c.customer_id AND o.total > 100
+);
+      </pre>
+    </section>
+
+    <section>
+      <h2>5 — Use Materialized Views for Heavy Aggregations</h2>
+      <p>Materialized views store precomputed results for expensive queries and can be refreshed periodically.</p>
+    </section>
+
+    <section>
+      <h2>6 — Date Manipulation & Gaps</h2>
+      <p>Use generate_series (Postgres) to fill missing dates and identify gaps:</p>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+SELECT d.day, COALESCE(sum(o.total),0) AS revenue
+FROM generate_series('2024-01-01'::date,'2024-01-31'::date,'1 day') d(day)
+LEFT JOIN orders o ON o.order_date::date = d.day
+GROUP BY d.day
+ORDER BY d.day;
+      </pre>
+    </section>
+
+    <section>
+      <h2>7 — Partitioning & Indexing</h2>
+      <p>Partition large tables by date and ensure appropriate indexes on filter and join columns. Partitioning reduces data scanned for date-bounded queries.</p>
+    </section>
+
+    <section>
+      <h2>8 — Tips to Debug Slow Queries</h2>
+      <ul>
+        <li>Run <code>EXPLAIN (ANALYZE)</code> to see query plans.</li>
+        <li>Check for sequential scans; add indexes where beneficial.</li>
+        <li>Break queries into steps using CTEs to isolate slow parts.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="https://use-the-index-luke.com/" target="_blank">Use The Index, Luke! (SQL performance guide)</a></li>
+        <li><a href="https://www.postgresql.org/docs/" target="_blank">Postgres docs (for window functions, partitions)</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conclusion</h2>
+      <p>SQL is a vast domain — focusing on window functions, CTEs, indexing, and partitioning will elevate your analysis and make queries more maintainable and faster. Keep practicing with real datasets to internalize these patterns.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+  </footer>
+  <script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

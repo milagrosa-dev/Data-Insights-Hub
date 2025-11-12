@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Insights Hub</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="./learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="./learn/python.html">Python</a></li>
+        <li><a href="./learn/powerbi.html">Power BI</a></li>
+        <li><a href="./learn/sql.html">SQL</a></li>
+        <li><a href="./learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="./learn/tableau.html">Tableau</a></li>
+        <li><a href="./learn/excel.html">Excel</a></li>
+        <li><a href="./learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="./blog.html">Blog</a></li>
+    <li><a href="./quiz.html">Quiz</a></li>
+    <li><a href="./contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+  <!-- Image Slider -->
+  <section class="slider">
+    <div class="slides">
+      <div class="slide fade">
+        <img src="images/Définition _ Data science _ Futura Tech.jpg"width="500"  alt="Data Charts">
+        <div class="caption">Explore trends and patterns in data 📈</div>
+      </div>
+      <div class="slide fade">
+        <img src="images/Unlocking the Power of Data Science_ Transforming Raw Data into Actionable Insights.jpg" width="500" alt="Team analyzing data">
+        <div class="caption">Collaboration makes analysis powerful 🤝</div>
+      </div>
+      <div class="slide fade">
+        <img src="images/Statistica.jpg" width="500" alt="Data Visualization">
+        <div class="caption">Turn numbers into insights with beautiful visuals 🎨</div>
+      </div>
+    </div>
+    <a class="prev" onclick="changeSlide(-1)">❮</a>
+    <a class="next" onclick="changeSlide(1)">❯</a>
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(0)"></span>
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro">
+      <h2>Welcome to the Hub</h2>
+      <p>Here at Data Insights Hub, we make data fun, exciting, and educational!  
+      Discover how data analysis, visualization, and modern tools can help you understand the world around you.  
+      Dive into our blog, learn new tools, and become a data hero! 🦸‍♂️🦸‍♀️</p>
+    </section>
+
+    <section class="highlights">
+      <h2>Quick Links</h2>
+      <div class="grid-highlights">
+        <div class="highlight">
+          <h3>📖 Blog</h3>
+          <p>Read interesting articles about data analysis and real-world insights.</p>
+          <a href="./blog.html" class="learn-btn">Visit Blog</a>
+        </div>
+        <div class="highlight">
+          <h3>🛠 Learn</h3>
+          <p>Explore tools like Python, Power BI, SQL, and Machine Learning.</p>
+          <a href="./learn.html" class="learn-btn">Start Learning</a>
+        </div>
+        <div class="highlight">
+          <h3>👤 About</h3>
+          <p>Learn more about our mission to make data accessible and fun.</p>
+          <a href="./about.html" class="learn-btn">About Us</a>
+        </div>
+        <div class="highlight">
+          <h3>📩 Contact</h3>
+          <p>Have questions or want to connect? Reach out to us!</p>
+          <a href="./contact.html" class="learn-btn">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+  </footer>
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

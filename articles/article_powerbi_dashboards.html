@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Creating Stunning Power BI Dashboards | Data Insights Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="../learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="../learn/python.html">Python</a></li>
+        <li><a href="../learn/powerbi.html">Power BI</a></li>
+        <li><a href="../learn/sql.html">SQL</a></li>
+        <li><a href="../learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="../learn/tableau.html">Tableau</a></li>
+        <li><a href="../learn/excel.html">Excel</a></li>
+        <li><a href="../learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="../blog.html">Blog</a></li>
+    <li><a href="../quiz.html">Quiz</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+  <div class="page-header">
+    <h1>📊 Creating Stunning Power BI Dashboards</h1>
+    <p>Design, publish, and share dashboards that communicate clear insights.</p>
+  </div>
+  
+  <main style="max-width:1000px;margin:30px auto;padding:20px;">
+    <section>
+      <h2>Intro</h2>
+      <p>This guide walks you through building a clear, interactive Power BI dashboard: connecting data, cleaning with Power Query, modeling, designing visuals, and publishing to Power BI Service.</p>
+      <img src="../images/A digital landscape where floating Tableau….jfif" alt="Power BI dashboard" style="width: 500px;border-radius:8px;margin:15px 0;">
+    </section>
+
+    <section>
+      <h2>Step 1 — Connect to Data</h2>
+      <p>Power BI can connect to Excel, databases, web APIs, and more. Use Power Query to combine sources and load a clean table for each business subject (sales, products, customers).</p>
+    </section>
+
+    <section>
+      <h2>Step 2 — Clean & Transform with Power Query</h2>
+      <p>Power Query provides a GUI for transformations: remove columns, pivot/unpivot, parse dates, and merge tables. Each step is recorded and can be refreshed automatically.</p>
+    </section>
+
+    <section>
+      <h2>Step 3 — Model Your Data</h2>
+      <p>Create relationships, add calculated columns or measures with DAX (Data Analysis Expressions). Keep your model star-shaped: fact tables (metrics) connected to dimension tables (attributes).</p>
+    </section>
+
+    <section>
+      <h2>Step 4 — Design Principles</h2>
+      <ul>
+        <li>Tell one story per dashboard.</li>
+        <li>Use hierarchy of importance — top-left for key KPI.</li>
+        <li>Limit colors and use corporate palette.</li>
+        <li>Make filters intuitive and add drill-through options.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Step 5 — Performance & Refresh</h2>
+      <p>Use query folding, avoid heavy calculated columns on large tables, and schedule dataset refreshes in Power BI Service.</p>
+    </section>
+
+    <section>
+      <h2>Sharing</h2>
+      <p>Publish to the Power BI Service and share dashboards with users or embed in SharePoint. Configure row-level security if different viewers should see different data.</p>
+    </section>
+
+    <section>
+      <h2>Design Examples & Tips</h2>
+      <p>Use a clean title, a short description, and tooltips. Provide a “what’s new” KPI and a time filter. Keep chart types simple; for comparisons use bar charts, for trends use line charts, for composition use stacked areas or donut charts sparingly.</p>
+    </section>
+
+    <section>
+      <h2>Training Resources</h2>
+      <ul>
+        <li><a href="https://docs.microsoft.com/en-us/power-bi/" target="_blank">Power BI Documentation</a></li>
+        <li><a href="https://www.youtube.com/watch?v=AGrl-H87pRU" target="_blank">Power BI Full Course — YouTube</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conclusion</h2>
+      <p>Creating effective dashboards is a mix of clean data, smart modeling, and clear design. Start with a question the dashboard must answer and iterate based on user feedback.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+  </footer>
+  <script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

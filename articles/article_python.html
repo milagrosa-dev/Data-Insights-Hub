@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Python for Data Analysis | Data Insights Hub</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="../learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="../learn/python.html">Python</a></li>
+        <li><a href="../learn/powerbi.html">Power BI</a></li>
+        <li><a href="../learn/sql.html">SQL</a></li>
+        <li><a href="../learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="../learn/tableau.html">Tableau</a></li>
+        <li><a href="../learn/excel.html">Excel</a></li>
+        <li><a href="../learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="../blog.html">Blog</a></li>
+    <li><a href="../quiz.html">Quiz</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<div class="page-header">
+    <h1>🐍 Python for Data Analysis</h1>
+    <p>Why Python is the go-to language for turning messy data into meaningful insights.</p>
+  </div>
+
+  <main class="blog-article" style="max-width:1000px;margin:30px auto;padding:20px;">
+    <section>
+      <h2>Introduction</h2>
+      <p>
+        Python has become the lingua franca of data analysis. Its readable syntax, huge ecosystem of libraries, and active community make it an excellent tool for extracting, cleaning, analyzing, and visualizing data. In this article we’ll walk through what Python is, why data analysts use it, how to install it, daily workflows, best libraries and tools, real-world examples, resources to learn, and fun facts.
+      </p>
+      <img src="../images/Unlocking the Power of Data Science_ Transforming Raw Data into Actionable Insights.jpg"  alt="Python data analysis" style="width: 500px;border-radius:8px;margin:15px 0;"  >
+    </section>
+
+    <section>
+      <h2>What is Python (brief)?</h2>
+      <p>
+        Python is a high-level, interpreted programming language created by Guido van Rossum and first released in 1991. It emphasizes readability and developer productivity. For data analysis, Python acts as a glue language that connects to data sources, processes raw data, and applies statistical or machine-learning methods.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why Analysts Love Python</h2>
+      <ul>
+        <li><strong>Readable and expressive:</strong> Easy-to-read code speeds development.</li>
+        <li><strong>Large ecosystem:</strong> Libraries like <code>pandas</code>, <code>numpy</code>, <code>matplotlib</code>, <code>seaborn</code>, <code>scikit-learn</code> and more.</li>
+        <li><strong>Integration:</strong> Reads/writes Excel, databases, web APIs, big data tools.</li>
+        <li><strong>Community & resources:</strong> Millions of tutorials, notebooks, and examples.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Core Libraries for Data Analysis</h2>
+      <p>Here are the libraries you’ll use daily:</p>
+      <ul>
+        <li><strong>Pandas:</strong> Data frames, grouping, pivoting, merging — the Swiss Army knife for tabular data.</li>
+        <li><strong>NumPy:</strong> Fast numerical arrays and linear algebra operations.</li>
+        <li><strong>Matplotlib & Seaborn:</strong> Visualizations — from basic charts to statistical plots.</li>
+        <li><strong>scikit-learn:</strong> Standard machine learning algorithms for classification, regression, clustering.</li>
+        <li><strong>Jupyter Notebooks:</strong> Interactive documents for analysis and storytelling.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How to Install Python</h2>
+      <p>
+        Two common approaches:
+      </p>
+      <ol>
+        <li><strong>Anaconda distribution</strong> (recommended for beginners): includes Python, Jupyter, and most scientific packages. Download from <a href="https://www.anaconda.com/products/distribution" target="_blank" rel="noopener">anaconda.com</a>.</li>
+        <li><strong>Python.org + pip</strong>: Install Python from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a> and use <code>pip</code> to install packages, e.g. <code>pip install pandas numpy matplotlib scikit-learn jupyter</code>.</li>
+      </ol>
+      <p>After installation, run <code>jupyter notebook</code> or <code>jupyter lab</code> to start an interactive environment.</p>
+    </section>
+
+    <section>
+      <h2>Typical Day-to-Day Workflow</h2>
+      <p>Here’s a common analyst workflow using Python:</p>
+      <ol>
+        <li><strong>Connect:</strong> Load data from CSV, Excel, SQL, or an API using <code>pandas.read_csv</code>, <code>read_excel</code>, or database connectors.</li>
+        <li><strong>Inspect:</strong> Use <code>.head()</code>, <code>.info()</code>, <code>.describe()</code> to understand structure and discover missing values.</li>
+        <li><strong>Clean:</strong> Handle missing data, remove duplicates, convert datatypes, and normalize values.</li>
+        <li><strong>Transform:</strong> Create new features, aggregate, pivot, and merge datasets.</li>
+        <li><strong>Analyze:</strong> Compute summary statistics, correlations, and test hypotheses.</li>
+        <li><strong>Model:</strong> Use scikit-learn to build predictive models, validate performance with cross-validation.</li>
+        <li><strong>Visualize & Share:</strong> Generate plots, save results to dashboards (Plotly/Dash, Tableau), export cleaned data.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Example: Quick Python Snippet</h2>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+import pandas as pd
+df = pd.read_csv('sales.csv')
+df['date'] = pd.to_datetime(df['date'])
+monthly = df.groupby(df['date'].dt.to_period('M'))['revenue'].sum()
+monthly.plot(kind='bar')
+      </pre>
+      <p>This small script loads sales, converts the date, groups monthly revenue and plots a bar chart — a typical mini-analysis using Python.</p>
+    </section>
+
+    <section>
+      <h2>Real-world Use Cases</h2>
+      <p>Python is used across industries: finance (risk models), healthcare (predictive analytics), retail (recommendation engines), marketing (A/B testing), and more. Small teams rely on Python scripts to automate recurring reports, while large organizations integrate Python into data pipelines and production systems.</p>
+    </section>
+
+    <section>
+      <h2>Best Practices</h2>
+      <ul>
+        <li>Work in virtual environments (conda or venv) to avoid dependency conflicts.</li>
+        <li>Use notebooks for exploration and scripts/modules for repeatable processes.</li>
+        <li>Document your code and share reproducible notebooks.</li>
+        <li>Use version control (Git) and unit tests for critical code.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Learning Resources</h2>
+      <p>Videos & courses:</p>
+      <ul>
+        <li><a href="https://www.youtube.com/watch?v=rfscVS0vtbw" target="_blank">Python Full Course for Beginners — YouTube</a></li>
+        <li><a href="https://www.coursera.org/specializations/data-science-python" target="_blank">Coursera: Python for Data Science</a></li>
+      </ul>
+      <p>Books & docs:</p>
+      <ul>
+        <li><a href="https://pandas.pydata.org/docs/" target="_blank">Pandas Documentation</a></li>
+        <li><a href="https://numpy.org/doc/" target="_blank">NumPy Documentation</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Fun Facts</h2>
+      <ul>
+        <li>Python’s name is inspired by Monty Python, not the snake.</li>
+        <li>Companies like Google, NASA, and Spotify use Python in production.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conclusion</h2>
+      <p>Python is a practical, powerful tool for data analysis — beginners can quickly produce valuable insights and experienced analysts can build production-quality systems. Start with small projects, learn the core libraries, and gradually explore machine learning and deployment.</p>
+      <p style="margin-top:12px">Want more? Try the practical tips article next: <a href="article_python_tips.html">Python Tips for Data Analysis</a>.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+  </footer>
+  <script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

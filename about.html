@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Data Insights Hub</title>
+   <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="./learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="./learn/python.html">Python</a></li>
+        <li><a href="./learn/powerbi.html">Power BI</a></li>
+        <li><a href="./learn/sql.html">SQL</a></li>
+        <li><a href="./learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="./learn/tableau.html">Tableau</a></li>
+        <li><a href="./learn/excel.html">Excel</a></li>
+        <li><a href="./learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="./blog.html">Blog</a></li>
+    <li><a href="./quiz.html">Quiz</a></li>
+    <li><a href="./contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+<div class="page-header">
+  <h1>👩‍💻 About Data Insights Hub</h1>
+  <p>Making data analysis fun, interactive, and easy to understand for everyone!</p>
+</div>
+
+<main>
+  <section class="about-section">
+    <div class="about-content">
+      <h2>Our Mission</h2>
+      <p>At Data Insights Hub, we believe that understanding data should be accessible, exciting, and empowering.  
+      Our mission is to help learners, analysts, and enthusiasts discover the power of data through tutorials, blogs, and interactive lessons.</p>
+
+      <h2>What We Do</h2>
+      <ul>
+        <li>📚 Educational content about data analysis and data science</li>
+        <li>🛠 Tutorials for tools like Python, Power BI, SQL, and Machine Learning</li>
+        <li>📝 Blog posts with practical tips, fun facts, and real-world examples</li>
+        <li>🎓 Learn resources for beginners and advanced users alike</li>
+      </ul>
+
+      <h2>Fun Fact</h2>
+      <p>Did you know? The first data analyst was likely a human computer in the 1800s who manually calculated astronomical data! Today, we use tools and machines, but the curiosity remains the same. 🌟</p>
+    </div>
+
+    <div class="about-media">
+      <video src="videos/docksidecruises.co.za - The Complete Data Analyst Roadmap (480p).mp4" controls width="400"></video>
+      <audio src="audio/docksidecruises.co.za - A Beginners Guide To The Data Analysis Process (320 KBps).mp3" controls></audio>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

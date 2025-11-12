@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Data Analysis Tools</title>
+   <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="./learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="./learn/python.html">Python</a></li>
+        <li><a href="./learn/powerbi.html">Power BI</a></li>
+        <li><a href="./learn/sql.html">SQL</a></li>
+        <li><a href="./learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="./learn/tableau.html">Tableau</a></li>
+        <li><a href="./learn/excel.html">Excel</a></li>
+        <li><a href="./learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="./blog.html">Blog</a></li>
+    <li><a href="./quiz.html">Quiz</a></li>
+    <li><a href="./contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+<main>
+  
+  <section class="learn-intro">
+    <h2>Start Learning Essential Data & Analytics Skills</h2>
+    <p>Explore our curated collection of learning paths to master the most in-demand tools and technologies in data, programming, and visualization.</p>
+  </section>
+
+  <section class="learn-grid">
+    <div class="learn-card">
+      <h3>🐍 Python</h3>
+      <p>Versatile programming language used in data analysis, automation, and machine learning.</p>
+      <a href="./learn/python.html" class="learn-btn">Learn More</a>
+    </div>
+
+    <div class="learn-card">
+      <h3>💾 SQL</h3>
+      <p>Essential language to query, manage, and analyze data in databases.</p>
+      <a href="./learn/sql.html" class="learn-btn">Learn More</a>
+    </div>
+
+    <div class="learn-card">
+      <h3>📊 Power BI</h3>
+      <p>Tool for creating interactive dashboards and business reports quickly.</p>
+      <a href="./learn/powerbi.html" class="learn-btn">Learn More</a>
+    </div>
+
+    <div class="learn-card">
+      <h3>🤖 Machine Learning</h3>
+      <p>Build models that predict outcomes and identify patterns from data.</p>
+      <a href="./learn/machinelearning.html" class="learn-btn">Learn More</a>
+    </div>
+
+    <div class="learn-card">
+      <h3>📈 Tableau</h3>
+      <p>Powerful data visualization tool to create interactive charts and dashboards.</p>
+      <a href="./learn/tableau.html" class="learn-btn">Learn More</a>
+    </div>
+
+    <div class="learn-card">
+      <h3>📊 Excel</h3>
+      <p>Spreadsheet software for calculations, data organization, and visualization.</p>
+      <a href="./learn/excel.html" class="learn-btn">Learn More</a>
+    </div>
+
+    <div class="learn-card">
+      <h3>📊 R Programming</h3>
+      <p>Specialized language for statistical analysis, predictive modeling, and visualization.</p>
+      <a href="./learn/r.html" class="learn-btn">Learn More</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

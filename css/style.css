@@ -1,0 +1,423 @@
+/* -------------------------- General Styles -------------------------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8faff;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+/* -------------------------- Header -------------------------- */
+.page-header {
+  text-align: center;
+  background: linear-gradient(135deg, #5a4bff, #8f8bff);
+  color: white;
+  padding: 60px 20px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #001f3f;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  color: #f39c12;
+  font-size: 1.8rem;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .nav-links li {
+  position: relative;
+}
+
+.navbar .nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.1rem;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s;
+}
+
+.navbar .nav-links li a:hover {
+  color: #f39c12;
+  border-bottom: 2px solid #f39c12;
+}
+
+/* --- Dropdown --- */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #002b5c;
+  top: 40px;
+  min-width: 180px;
+  border-radius: 6px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  z-index: 1001;
+  flex-direction: column;
+}
+
+.dropdown-content li {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.dropdown-content li:last-child {
+  border-bottom: none;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 10px 15px;
+  text-align: left;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #004080;
+  color: #f39c12;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+/* --- Mobile Menu --- */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #001f3f;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    text-align: center;
+    padding: 15px 0;
+  }
+
+  .navbar .nav-links.active {
+    display: flex;
+  }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background-color: #002b5c;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: none;
+  }
+
+  .dropdown .dropbtn::after {
+    content: " ▼";
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+/* -------------------------- Slider -------------------------- */
+.slider {
+  position: relative;
+  max-width: 1000px;
+  margin: 30px auto;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slides .slide {
+  display: none;
+  position: relative;
+}
+
+.slides .slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.caption {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+  color: white;
+  background-color: rgba(0,0,0,0.5);
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  background-color: rgba(0,0,0,0.3);
+  border-radius: 50%;
+  transition: background-color 0.3s;
+  user-select: none;
+}
+
+.prev {
+  left: 15px;
+}
+
+.next {
+  right: 15px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.6);
+}
+
+.dots {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 5px;
+  display: inline-block;
+  background-color: #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: #5a4bff;
+}
+/* -------------------------- Quick Links Grid (Learn / Highlights) -------------------------- */
+.highlights, .blog-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.grid-highlights, .blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.highlight, .blog-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight:hover, .blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(90, 75, 255, 0.2);
+}
+
+.highlight h3, .blog-card h3 {
+  color: #5a4bff;
+}
+
+.highlight p, .blog-card p {
+  font-size: 15px;
+  color: #444;
+  margin: 15px 0;
+}
+
+.learn-btn {
+  display: inline-block;
+  background-color: #5a4bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.learn-btn:hover {
+  background-color: #4334d9;
+}
+
+/* -------------------------- About Page -------------------------- */
+.about-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  padding: 50px 20px;
+  align-items: center;
+}
+
+.about-content ul {
+  text-align: left;
+}
+
+.about-media video, .about-media audio {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* -------------------------- Contact Form -------------------------- */
+.contact-form-section {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form-section label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+
+.contact-form-section input[type="text"],
+.contact-form-section input[type="email"],
+.contact-form-section textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.contact-form-section fieldset {
+  margin-top: 15px;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+/* --- Learn Grid --- */
+.learn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.learn-card {
+  background-color: #f0f8ff;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.learn-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+  background-color: #e0f7fa;
+}
+
+.learn-card h3 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.learn-card p {
+  font-size: 1em;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.learn-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  background-color: #00796b;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.learn-btn:hover {
+  background-color: #004d40;
+  transform: scale(1.05);
+}
+
+/* Optional: give each card a slight color tint based on tool */
+.learn-card:nth-child(1) { border-top: 5px solid #f44336; } /* Python - Red */
+.learn-card:nth-child(2) { border-top: 5px solid #2196f3; } /* SQL - Blue */
+.learn-card:nth-child(3) { border-top: 5px solid #ff9800; } /* Power BI - Orange */
+.learn-card:nth-child(4) { border-top: 5px solid #9c27b0; } /* ML - Purple */
+.learn-card:nth-child(5) { border-top: 5px solid #4caf50; } /* Tableau - Green */
+.learn-card:nth-child(6) { border-top: 5px solid #3f51b5; } /* Excel - Indigo */
+.learn-card:nth-child(7) { border-top: 5px solid #ff5722; } /* R - Deep Orange */
+
+/* -------------------------- Quiz Page -------------------------- */
+.quiz-section {
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.question {
+  margin-bottom: 20px;
+}
+
+/* -------------------------- Footer -------------------------- */
+footer { 
+  background-color: #333; 
+  color: white; 
+  text-align: center;
+  padding: 15px; 
+  margin-top: 40px;
+  position: relative; 
+} 
+
+
+/* -------------------------- Responsive -------------------------- */
+@media screen and (max-width: 600px) {
+  .slides .slide img {
+    height: 250px;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-highlights, .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

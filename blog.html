@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Data Insights Hub</title>
+   <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="./learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="./learn/python.html">Python</a></li>
+        <li><a href="./learn/powerbi.html">Power BI</a></li>
+        <li><a href="./learn/sql.html">SQL</a></li>
+        <li><a href="./learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="./learn/tableau.html">Tableau</a></li>
+        <li><a href="./learn/excel.html">Excel</a></li>
+        <li><a href="./learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="./blog.html">Blog</a></li>
+    <li><a href="./quiz.html">Quiz</a></li>
+    <li><a href="./contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<div class="page-header">
+  <h1>📝 Data Insights Blog</h1>
+  <p>All things Data Analysis, fun insights, tips, and tools!</p>
+</div>
+
+<main>
+  <section class="blog-section">
+    <h2>Latest Articles</h2>
+    <div class="blog-grid">
+
+      <article class="blog-card">
+        <img src="images/A dynamic and diverse team of financial analysts….jfif" width="150" height="150"alt="Machine Learning">
+        <h3>🐍 Python for Data Analysis</h3>
+        <p>Learn what is python and how to use it.</p>
+        <a href="./articles/article_python.html" class="learn-btn">Read More</a>
+      </article>
+
+      <article class="blog-card">
+        <img src="images/Custom Backend API in Python or Node_js for Your App or Website.jpg" width="150" height="150" alt="Python for Data Analysis">
+        <h3>🐍 Python Tips for Data Analysis</h3>
+        <p>Discover the top Python libraries for analyzing, cleaning, and visualizing your data effectively.</p>
+        <a href="./articles/article_python_tips.html" class="learn-btn">Read More</a>
+      </article>
+
+      <article class="blog-card">
+        <img src="images/Explore Data Analysis and Interpretation….jfif" width="150" height="150" alt="Power BI Dashboards">
+        <h3>📊 Creating Stunning Power BI Dashboards</h3>
+        <p>Learn how to transform raw data into interactive and insightful dashboards that tell a story.</p>
+        <a href="./articles/article_powerbi_dashboards.html" class="learn-btn">Read More</a>
+      </article>
+
+      <article class="blog-card">
+        <img src="images/_Skills required for data analyst_.jfif" width="150" height="150" alt="Machine Learning">
+        <h3>💾 SQL: Unlocking the Power of Databases</h3>
+        <p>How SQL lets you find, combine and summarize data from large datasets quickly..</p>
+        <a href="./articles/article_sql.html" class="learn-btn">Read More</a>
+      </article>
+
+      <article class="blog-card">
+        <img src="images/Step into the world of advanced business analytics….jfif" width="150" height="150" alt="SQL Queries">
+        <h3>💾 SQL Tricks Every Data Analyst Should Know</h3>
+        <p>Master the art of querying databases efficiently and discover tips to handle big datasets.</p>
+        <a href="./articles/article_sql_tips.html" class="learn-btn">Read More</a>
+      </article>
+
+      <article class="blog-card">
+        <img src="images/Epic Lighting Effects Tutorial.jpg" width="150" height="150" alt="Machine Learning">
+        <h3>🤖 Machine Learning Basics for Beginners</h3>
+        <p>An easy guide to understanding algorithms, predictions, and how machine learning is shaping the world.</p>
+        <a href="./articles/article_visualization.html" class="learn-btn">Read More</a>
+      </article>
+
+
+
+
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>

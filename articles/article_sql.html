@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SQL: Unlocking the Power of Databases | Data Insights Hub</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">Data Insights Hub</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+
+    <!-- Dropdown Menu -->
+    <li class="dropdown">
+      <a href="../learn.html" class="dropbtn">Learn ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="../learn/python.html">Python</a></li>
+        <li><a href="../learn/powerbi.html">Power BI</a></li>
+        <li><a href="../learn/sql.html">SQL</a></li>
+        <li><a href="../learn/machinelearning.html">Machine Learning</a></li>
+        <li><a href="../learn/tableau.html">Tableau</a></li>
+        <li><a href="../learn/excel.html">Excel</a></li>
+        <li><a href="../learn/r.html">R Language</a></li>
+      </ul>
+    </li>
+
+    <li><a href="../blog.html">Blog</a></li>
+    <li><a href="../quiz.html">Quiz</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+  <div class="page-header">
+    <h1>💾 SQL: Unlocking the Power of Databases</h1>
+    <p>How SQL lets you find, combine and summarize data from large datasets quickly.</p>
+  </div>
+
+  <main style="max-width:1000px;margin:30px auto;padding:20px;">
+    <section>
+      <h2>Introduction</h2>
+      <p>SQL (Structured Query Language) is the standard language for relational databases. It allows you to query, filter, aggregate and join data from tables. In this article we’ll explain SQL fundamentals, show examples, cover how to set up a database, give real use cases, and point to resources for practice.</p>
+      <img src="../images/Discover the top tools and software used by data….jfif" alt="SQL database" style="width: 500px;border-radius:8px;margin:15px 0;">
+    </section>
+
+    <section>
+      <h2>What is SQL?</h2>
+      <p>SQL is a declarative language: you tell the database <em>what</em> you want, not <em>how</em> to compute it. Typical operations include SELECT, INSERT, UPDATE, DELETE, and DDL statements for schema (CREATE TABLE).</p>
+    </section>
+
+    <section>
+      <h2>Basic Queries</h2>
+      <p>Examples:</p>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+-- select columns
+SELECT order_id, customer_id, total
+FROM orders
+WHERE order_date >= '2024-01-01';
+
+-- aggregate example
+SELECT customer_id, SUM(total) AS total_spent
+FROM orders
+GROUP BY customer_id
+ORDER BY total_spent DESC;
+      </pre>
+    </section>
+
+    <section>
+      <h2>Joins and Combining Data</h2>
+      <p>One of SQL’s superpowers is combining data from tables with JOINs:</p>
+      <pre style="background:#f4f4f4;padding:10px;border-radius:6px;">
+SELECT o.order_id, o.total, c.name
+FROM orders o
+JOIN customers c ON o.customer_id = c.customer_id;
+      </pre>
+      <p>Joins let analysts combine facts (orders) with dimensions (customers) easily.</p>
+    </section>
+
+    <section>
+      <h2>Installing SQL (Database engines)</h2>
+      <p>Popular systems include:</p>
+      <ul>
+        <li><strong>PostgreSQL:</strong> Robust open-source DB. Download from <a href="https://www.postgresql.org/" target="_blank">postgresql.org</a>.</li>
+        <li><strong>MySQL / MariaDB:</strong> Popular for web apps. Download from <a href="https://www.mysql.com/" target="_blank">mysql.com</a>.</li>
+        <li><strong>SQLite:</strong> Lightweight file-based DB that requires no server (great for local testing).</li>
+      </ul>
+      <p>For GUI tools: pgAdmin (Postgres), MySQL Workbench, DBeaver (multi-DB).</p>
+    </section>
+
+    <section>
+      <h2>Real-world Use Cases</h2>
+      <p>SQL is used to generate business reports, extract data for dashboards, power recommendation systems, and support analytics teams. Marketing teams pull campaign performance; finance teams build P&L reports; product teams track engagement events.</p>
+    </section>
+
+    <section>
+      <h2>Performance Tips</h2>
+      <ul>
+        <li>Index columns used in WHERE and JOIN clauses.</li>
+        <li>Avoid SELECT * in production queries — select only needed columns.</li>
+        <li>Use EXPLAIN to inspect query plans.</li>
+        <li>Use materialized views for expensive repeated aggregates.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Practice Resources</h2>
+      <ul>
+        <li><a href="https://www.sqlbolt.com/" target="_blank">SQLBolt — interactive lessons</a></li>
+        <li><a href="https://www.kaggle.com/learn/intro-to-sql" target="_blank">Kaggle SQL microcourse</a></li>
+        <li><a href="https://www.youtube.com/watch?v=HXV3zeQKqGY" target="_blank">SQL Tutorial for Beginners — YouTube</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conclusion</h2>
+      <p>SQL remains an essential skill for anyone working with data. Its speed, simplicity, and ubiquity make it the backbone of modern analytics. Master the basics — SELECT, JOIN, GROUP BY — and you’ll be able to access the data you need to do meaningful analysis.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Milagrosa Macuacu | Data Insights Hub</p>
+  </footer>
+  <script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+  }
+</script>
+</body>
+</html>
