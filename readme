@@ -1,5 +1,29 @@
+# Data Insights Hub – Data Visualization Web Project
+
+## Overview
+Data Insights Hub is a web-based platform designed to showcase data exploration, analysis, and visualization. The project focuses on presenting data in an interactive and user-friendly way, helping users understand datasets through charts, graphs, and structured layouts.
+
+This project demonstrates front-end web development combined with data visualization skills, providing a prototype experience for data enthusiasts, analysts, and decision-makers.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+
+## Project Scope
+This project is a **front-end prototype** and does not include backend database connections or real-time analytics. It demonstrates the ability to visualize and present data effectively in a web environment.
+
+## What I Learned
+- Building interactive data visualizations with JavaScript
+- Creating dashboards and structured layouts
+- Applying responsive design principles
+- Presenting complex datasets in a clear and meaningful way
+- Deploying a website using GitHub Pages
+
+## Live Demo
+https://milagrosa-dev.github.io/Data-Insights-Hub/
+
+## Author
+Milagrosa Macuacu  
 12 November 2025
-
- Developer: Milagrosa
-
- Data Insight Hub is a centralized platform for exploring, analyzing, and visualizing data. It enables users to uncover actionable insights through interactive dashboards, dynamic reports, and automated analytics tools. Designed for data enthusiasts, analysts, and decision-makers, it simplifies complex datasets into clear, meaningful stories that drive smarter business and research outcomes.
