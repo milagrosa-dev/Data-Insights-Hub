@@ -1,25 +1,32 @@
-# Data Insights Hub – Data Visualization Web Project
+# Data Insights Hub – Front-End Data Visualization Website
 
 ## Overview
-Data Insights Hub is a web-based platform designed to showcase data exploration, analysis, and visualization. The project focuses on presenting data in an interactive and user-friendly way, helping users understand datasets through charts, graphs, and structured layouts.
+Data Insights Hub is a front-end web project designed to showcase data-focused layouts, visual presentation, and structured information design. The website demonstrates how data concepts can be communicated clearly through clean UI, charts, and content organization.
 
-This project demonstrates front-end web development combined with data visualization skills, providing a prototype experience for data enthusiasts, analysts, and decision-makers.
+This project focuses on **front-end development and visual storytelling**, rather than backend analytics or real-time data processing.
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
+## Features Implemented
+- Data-themed web pages and sections
+- Chart-style and insight-focused layouts
+- Clean navigation and structured content
+- Responsive, user-friendly interface
+- Interactive elements using JavaScript
 
 ## Project Scope
-This project is a **front-end prototype** and does not include backend database connections or real-time analytics. It demonstrates the ability to visualize and present data effectively in a web environment.
+This is a **front-end prototype project**.  
+It does not include backend services, databases, or live data connections. The purpose is to demonstrate UI design, layout structure, and data-oriented presentation.
 
 ## What I Learned
-- Building interactive data visualizations with JavaScript
-- Creating dashboards and structured layouts
-- Applying responsive design principles
-- Presenting complex datasets in a clear and meaningful way
-- Deploying a website using GitHub Pages
+- Designing interfaces for data presentation
+- Structuring information for clarity and readability
+- Improving front-end layout consistency
+- Using JavaScript for interactive elements
+- Deploying projects with GitHub Pages
 
 ## Live Demo
 https://milagrosa-dev.github.io/Data-Insights-Hub/
